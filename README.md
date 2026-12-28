@@ -30,9 +30,9 @@ Map classes: Good (> 30 Mbps), Moderate (15-30 Mbps), Poor (< 15 Mbps).
 |---|---|---|
 | Lagos | 45.2 | 4.5% |
 | Abuja (FCT) | 38.5 | 12% |
-| Port Harcourt | 28.4 | - |
-| Umuahia | 18.5 | - |
-| Kano | 12.1 | TODO: confirm |
+| Port Harcourt | 28.4 | 10% |
+| Umuahia | 18.5 | 60% |
+| Kano | 12.1 | 85% |
 | Sokoto | 6.8 | 75% |
 | Maiduguri | 5.2 | 80% |
 
